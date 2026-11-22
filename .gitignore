@@ -1,0 +1,20 @@
+# Private keys
+*.key
+*.pem
+
+# Private CA database / serial working files
+*.srl
+*.db
+*.db.attr
+*.old
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python (if needed)
+__pycache__/
