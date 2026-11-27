@@ -1,20 +1,56 @@
-# Private keys
+# =====================================
+# PRIVATE KEYS AND SENSITIVE INFORMATION
+# =====================================
+
 *.key
 *.pem
+*.p12
+*.pfx
+*.p7b
+*.p7c
 
-# Private CA database / serial working files
+# Private key backups
+*.key.backup
+*.key.bak
+
+# Passphrase and secret files
+*.pass
+*.password
+secrets.txt
+
+# =====================================
+# OPENSSL GENERATED / INTERMEDIATE FILES
+# =====================================
+
 *.srl
-*.db
-*.db.attr
-*.old
+*.der
+*.bin
 
-# Temporary files
-*.tmp
-*.log
+# =====================================
+# OPERATING SYSTEM FILES
+# =====================================
 
-# Operating system files
-.DS_Store
+# Windows
 Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
-# Python (if needed)
-__pycache__/
+# macOS
+.DS_Store
+
+# =====================================
+# EDITORS
+# =====================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================================
+# TEMPORARY FILES
+# =====================================
+
+*.tmp
+*.temp
+*.log
